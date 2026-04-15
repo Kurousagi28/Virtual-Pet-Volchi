@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Volchi - Pet Naga Api Petir</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>VOLCHI</h1>
+      <div class="top-right">
+        <span class="coin-icon">🪙</span>
+        <span id="coins">0</span>
+        <button id="musicBtn">� Music</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="left-panel">
+        <div class="pet-card">
+          <div class="pet-bg">
+            <img id="bgImage" src="assets/bg_cave_lava.png" alt="background" />
+          </div>
+          <div class="pet-area">
+            <img id="petSprite" src="assets/volchi_lvl1.png" alt="Volchi" width="256" />
+          </div>
+          <div id="stars" class="stars">
+            <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+          </div>
+
+          <div id="level-info">Level 1 – 0/50 EXP</div>
+          <div id="exp-container">
+            <div id="exp-bar"></div>
+          </div>
+        </div>
+
+        <div class="status-bars">
+          <div class="stat-row"><label>Hunger</label><progress id="hunger" value="50" max="100"></progress></div>
+          <div class="stat-row"><label>Energy</label><progress id="energy" value="50" max="100"></progress></div>
+          <div class="stat-row"><label>Happy</label><progress id="happiness" value="50" max="100"></progress></div>
+          <div class="stat-row"><label>Clean</label><progress id="cleanliness" value="50" max="100"></progress></div>
+        </div>
+
+        <div class="actions">
+          <button id="feedBtn" onclick="feedVolchi()">Feed</button>
+          <button id="playBtn" onclick="playWithVolchi()">Play</button>
+          <button id="sleepBtn" onclick="sleepVolchi()">Sleep</button>
+          <button id="cleanBtn" onclick="cleanVolchi()">Clean</button>
+        </div>
+      </section>
+
+      <section class="right-panel">
+        <div class="info-card">
+          <p><strong id="levelText">Lvl 1</strong></p>
+          <p>EXP: <span id="expText">0</span> / <span id="expNeeded">100</span></p>
+          <p>Status: <span id="petState">Sehat</span></p>
+        </div>
+
+        <div class="shop-card">
+          <h3>Shop</h3>
+          <div id="shopList" class="shop-list"></div>
+        </div>
+
+        <div class="controls">
+          <button id="saveBtn">Save</button>
+          <button id="resetBtn">Reset</button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <small>Volchi - Virtual Pet Naga Api Petir</small>
+    </footer>
+  </div>
+
+  <audio id="roarSound" src="assets/roar.mp3" preload="auto"></audio>
+  <audio id="bgMusic" src="assets/bgm.mp3" loop preload="auto"></audio>
+
+  <script src="main.js"></script>
+</body>
+</html>
